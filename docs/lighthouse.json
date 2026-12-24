@@ -1,0 +1,56 @@
+[
+  {
+    "version": "13.9.1",
+    "formFactor": "mobile",
+    "url": "http://127.0.0.1:3177/",
+    "throttling": "simulate",
+    "scores": {
+      "Performance": 100,
+      "Accessibility": 100,
+      "Best Practices": 100,
+      "SEO": 100
+    },
+    "metrics": {
+      "total-blocking-time": "10 ms",
+      "largest-contentful-paint": "0.8 s",
+      "first-contentful-paint": "0.8 s",
+      "cumulative-layout-shift": "0"
+    }
+  },
+  {
+    "version": "13.9.1",
+    "formFactor": "mobile",
+    "url": "http://127.0.0.1:3177/",
+    "throttling": "simulate",
+    "scores": {
+      "Performance": 100,
+      "Accessibility": 100,
+      "Best Practices": 100,
+      "SEO": 100
+    },
+    "metrics": {
+      "total-blocking-time": "10 ms",
+      "largest-contentful-paint": "0.8 s",
+      "first-contentful-paint": "0.8 s",
+      "cumulative-layout-shift": "0"
+    }
+  },
+  {
+    "version": "13.9.1",
+    "formFactor": "mobile",
+    "url": "http://127.0.0.1:3177/",
+    "throttling": "simulate",
+    "scores": {
+      "Performance": 100,
+      "Accessibility": 100,
+      "Best Practices": 100,
+      "SEO": 100
+    },
+    "metrics": {
+      "total-blocking-time": "20 ms",
+      "largest-contentful-paint": "0.8 s",
+      "first-contentful-paint": "0.8 s",
+      "cumulative-layout-shift": "0"
+    }
+  }
+]
